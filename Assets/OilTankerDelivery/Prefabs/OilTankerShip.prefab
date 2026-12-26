@@ -1,5 +1,37 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &296495784080638221
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6557232163787367378}
+  m_Layer: 0
+  m_Name: OrientPivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6557232163787367378
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 296495784080638221}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6378067277689836427}
+  m_Father: {fileID: 3689567564624760014}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5204330901025413454
 GameObject:
   m_ObjectHideFlags: 0
@@ -2307,7 +2339,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3689567564624760014}
-  - component: {fileID: 8761291464732524506}
   - component: {fileID: 6180354959269710621}
   - component: {fileID: 7360066621310837609}
   m_Layer: 0
@@ -2330,33 +2361,12 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 6378067277689836427}
+  - {fileID: 6557232163787367378}
   - {fileID: 1780372815412511349}
   - {fileID: 3888712761137220862}
   - {fileID: 6063149213191106988}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &8761291464732524506
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7408386669316208931}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 10.6, y: 8, z: 47}
-  m_Center: {x: 0, y: 2.5, z: 0}
 --- !u!114 &6180354959269710621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7013,7 +7023,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 3689567564624760014}
+    m_TransformParent: {fileID: 6557232163787367378}
     m_Modifications:
     - target: {fileID: -9143168499191958354, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -7065,19 +7075,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.00000004371139
+      value: 0.7071067
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -8446,18 +8456,1056 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -8285881601411639060, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8129779251029087444}
+    - targetCorrespondingSourceObject: {fileID: -8285881601411639060, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7873913836195987769}
+    - targetCorrespondingSourceObject: {fileID: -5066224676745633136, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7562603902727365968}
+    - targetCorrespondingSourceObject: {fileID: -5066224676745633136, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2062066755296199530}
+    - targetCorrespondingSourceObject: {fileID: -2547009298590160081, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1312510543615912145}
+    - targetCorrespondingSourceObject: {fileID: -2547009298590160081, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6896752912266916212}
+    - targetCorrespondingSourceObject: {fileID: 9182839974029248210, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 763201903082400117}
+    - targetCorrespondingSourceObject: {fileID: 9182839974029248210, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4285522503723986632}
+    - targetCorrespondingSourceObject: {fileID: 9182839974029248210, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6795902097410151694}
+    - targetCorrespondingSourceObject: {fileID: 2594961209290716508, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9087544618876407755}
+    - targetCorrespondingSourceObject: {fileID: 2594961209290716508, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8749649995781207254}
+    - targetCorrespondingSourceObject: {fileID: 2594961209290716508, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6236620203400002117}
+    - targetCorrespondingSourceObject: {fileID: -5332757037884454819, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4598333825036549288}
+    - targetCorrespondingSourceObject: {fileID: -5332757037884454819, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 478001632907562288}
+    - targetCorrespondingSourceObject: {fileID: -5332757037884454819, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6947599094088267273}
+    - targetCorrespondingSourceObject: {fileID: 6679202119788756948, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8889681045582451993}
+    - targetCorrespondingSourceObject: {fileID: 6679202119788756948, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1049225273519666101}
+    - targetCorrespondingSourceObject: {fileID: 6679202119788756948, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5600471118573458876}
+    - targetCorrespondingSourceObject: {fileID: -3839433062065429893, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4601717586047485014}
+    - targetCorrespondingSourceObject: {fileID: -3839433062065429893, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8269351221517304526}
+    - targetCorrespondingSourceObject: {fileID: -3839433062065429893, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6508455381205018439}
+    - targetCorrespondingSourceObject: {fileID: 3694428627465007634, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9082059663456838936}
+    - targetCorrespondingSourceObject: {fileID: 3694428627465007634, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7660424802011387796}
+    - targetCorrespondingSourceObject: {fileID: 333490266619811264, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7055557747653549603}
+    - targetCorrespondingSourceObject: {fileID: 333490266619811264, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2964630386697248422}
+    - targetCorrespondingSourceObject: {fileID: 8958747396943530084, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1418787335410375619}
+    - targetCorrespondingSourceObject: {fileID: 8958747396943530084, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 614390946131439831}
+    - targetCorrespondingSourceObject: {fileID: -7554611326343591802, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7357361582316842275}
+    - targetCorrespondingSourceObject: {fileID: -7554611326343591802, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8118795055817748508}
+    - targetCorrespondingSourceObject: {fileID: -2099380619201425002, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4095365956822645615}
+    - targetCorrespondingSourceObject: {fileID: -2099380619201425002, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1705173468294830789}
+    - targetCorrespondingSourceObject: {fileID: -2099380619201425002, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4589016921852628298}
+    - targetCorrespondingSourceObject: {fileID: -2199411855252498353, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9171615283398608607}
+    - targetCorrespondingSourceObject: {fileID: -2199411855252498353, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 277933803658036350}
+    - targetCorrespondingSourceObject: {fileID: -2199411855252498353, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6419858364733734056}
+    - targetCorrespondingSourceObject: {fileID: -8440451275331582713, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7106470522663519952}
+    - targetCorrespondingSourceObject: {fileID: -8440451275331582713, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3421184312272985}
+    - targetCorrespondingSourceObject: {fileID: -8440451275331582713, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1416775080158638990}
+    - targetCorrespondingSourceObject: {fileID: -7951573033952675282, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3650833985084366342}
+    - targetCorrespondingSourceObject: {fileID: -7951573033952675282, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5060360132628037296}
+    - targetCorrespondingSourceObject: {fileID: 8361009657392345407, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3237228375028685115}
+    - targetCorrespondingSourceObject: {fileID: 8361009657392345407, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2332761937144494618}
+    - targetCorrespondingSourceObject: {fileID: -1234805376791957692, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1926219816168878938}
+    - targetCorrespondingSourceObject: {fileID: -1234805376791957692, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4865701093670047581}
+    - targetCorrespondingSourceObject: {fileID: -3250545734806075761, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4026492881064154868}
+    - targetCorrespondingSourceObject: {fileID: -3250545734806075761, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6488357196665880133}
+    - targetCorrespondingSourceObject: {fileID: -5939641952937889441, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7710492033283362884}
+    - targetCorrespondingSourceObject: {fileID: -5939641952937889441, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9181996754338948248}
+    - targetCorrespondingSourceObject: {fileID: -1240085922151746573, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3825783421038463126}
+    - targetCorrespondingSourceObject: {fileID: -1240085922151746573, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8170324756511696067}
   m_SourcePrefab: {fileID: 100100000, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+--- !u!1 &265430428098830159 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2547009298590160081, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1312510543615912145
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 265430428098830159}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.93, y: 1.93, z: 3.9}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6896752912266916212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 265430428098830159}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: ISO Oil Tank Container (Starboard)
+  category: OIL CARGO
+  description: 20ft pressure-rated tank container in steel ISO frame carrying specialty petroleum additives/lubricants.
+  specs: "Stainless Cylindrical Vessel  \u2022  Reinforced Corner Castings"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &268107012662414260 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6679202119788756948, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8889681045582451993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 268107012662414260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Deck Pipeline \u2014 Petrol / Diesel"
+  fluidType: 1
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.98, g: 0.8, b: 0.14, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &1049225273519666101
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 268107012662414260}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6009741, y: 0.61, z: 26.849998}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5600471118573458876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 268107012662414260}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Deck Pipeline \u2014 Petrol / Diesel"
+  category: SHIP PIPELINE
+  description: High-grade refined petrol/diesel line equipped with bolted flanges and expansion loops. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: Petrol  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 8889681045582451993}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
 --- !u!4 &405805407042401676 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6532610652265136620, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
   m_PrefabInstance: {fileID: 6848228016469029984}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1002744677255525103 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3250545734806075761, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &4026492881064154868
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002744677255525103}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 6.05, y: 4.05, z: 0.39}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6488357196665880133
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1002744677255525103}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Aft Helipad Service Deck
+  category: AVIATION
+  description: Reinforced steel helipad platform for pilot boarding and offshore emergency medical evacuation.
+  specs: "5.8 \xD7 3.8 m Marking  \u2022  Non-Slip Coating  \u2022  Steel Support Struts"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &1566791837819115035 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3839433062065429893, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4601717586047485014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1566791837819115035}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Deck Pipeline \u2014 Heavy Fuel"
+  fluidType: 0
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.92, g: 0.32, b: 0.12, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &8269351221517304526
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1566791837819115035}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6009741, y: 0.61, z: 26.849998}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6508455381205018439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1566791837819115035}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Deck Pipeline \u2014 Heavy Fuel"
+  category: SHIP PIPELINE
+  description: Dedicated heavy fuel oil distribution header spanning the length of the tank deck. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: CrudeOil  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 4601717586047485014}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
 --- !u!4 &2030317831708328952 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4838247361717106584, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
   m_PrefabInstance: {fileID: 6848228016469029984}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2340125048666780338 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9182839974029248210, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &763201903082400117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2340125048666780338}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Deck Pipeline \u2014 Marine Fuel"
+  fluidType: 2
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.14, g: 0.78, b: 0.96, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &4285522503723986632
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2340125048666780338}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5619769, y: 0.57, z: 26.849998}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6795902097410151694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2340125048666780338}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Deck Pipeline \u2014 Marine Fuel"
+  category: SHIP PIPELINE
+  description: Marine bunker / ballast transfer line keeping hull draft and trim balanced during oil loading. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: MarineFuel  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 763201903082400117}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &2547373081576733700 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8958747396943530084, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1418787335410375619
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2547373081576733700}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.062046, y: 2.0899997, z: 2.0900002}
+  m_Center: {x: -0.000000059604645, y: -0.00000008940697, z: 0}
+--- !u!114 &614390946131439831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2547373081576733700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Port Enclosed Lifeboat
+  category: SAFETY
+  description: Mirror port-side enclosed emergency evacuation boat suspended in yellow steel davits.
+  specs: "Capacity: 24 Crew  \u2022  Self-Righting  \u2022  Diesel Engine"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &3098915132117910879 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8361009657392345407, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &3237228375028685115
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3098915132117910879}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.912951, y: 0.93, z: 6.25}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2332761937144494618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3098915132117910879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Radar & Communications Mast
+  category: NAVIGATION
+  description: Supports rotating X-band and S-band marine radar scanners, masthead steaming lights, and antennas.
+  specs: "Top Elev: +22.5 m  \u2022  Dual Rotating Scanners"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &3585885050923452307 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1240085922151746573, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &3825783421038463126
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3585885050923452307}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.677834, y: 4.5716, z: 4.05}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8170324756511696067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3585885050923452307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Engine Exhaust Funnel (Smokestack)
+  category: PROPULSION
+  description: Tapered livery smokestack venting twin marine diesel propulsion exhaust ducts behind the bridge.
+  specs: "Height: +18.6 m  \u2022  Twin Diesel Exhausts  \u2022  Heat Shielded"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &3590736788409359140 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1234805376791957692, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1926219816168878938
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3590736788409359140}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.53, y: 1.7, z: 2.6}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &4865701093670047581
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3590736788409359140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Hydrofoil Steering Rudder
+  category: STEERING
+  description: Balanced streamlined rudder blade turning smoothly behind the propeller wash.
+  specs: "Max Deflection: \xB134\xB0  \u2022  Electro-Hydraulic Gear"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &4455268858045621750 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2099380619201425002, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4095365956822645615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4455268858045621750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Ship Manifold \u2014 Marine Fuel Line"
+  fluidType: 2
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.14, g: 0.78, b: 0.96, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &1705173468294830789
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4455268858045621750}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.66999996, y: 0.66999996, z: 9.95}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &4589016921852628298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4455268858045621750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Ship Manifold \u2014 Marine Fuel Line"
+  category: SHIP PIPELINE
+  description: Transverse marine fuel bunker manifold routing oil into forward and aft cargo tanks. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: MarineFuel  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 4095365956822645615}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &4500175245153922095 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2199411855252498353, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9171615283398608607
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4500175245153922095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Ship Manifold \u2014 Crude Oil Line"
+  fluidType: 0
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.86, g: 0.34, b: 0.06, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &277933803658036350
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4500175245153922095}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.66999996, y: 0.66999996, z: 9.95}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6419858364733734056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4500175245153922095}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Ship Manifold \u2014 Crude Oil Line"
+  category: SHIP PIPELINE
+  description: Transverse amidships crossover pipe receiving dark crude oil from the jetty's red loading arm. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: CrudeOil  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 9171615283398608607}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &5197552124789423334 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7554611326343591802, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &7357361582316842275
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5197552124789423334}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 2.062046, y: 2.0899997, z: 2.0900002}
+  m_Center: {x: -0.000000059604645, y: -0.00000008940697, z: 0}
+--- !u!114 &8118795055817748508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5197552124789423334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Starboard Enclosed Lifeboat
+  category: SAFETY
+  description: Free-fall/davit-launched fire-protected SOLAS safety lifeboat painted high-visibility maritime orange.
+  specs: "Capacity: 24 Crew  \u2022  Self-Righting  \u2022  Diesel Engine"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &5669923545332797006 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7951573033952675282, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &3650833985084366342
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5669923545332797006}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.01, y: 1.01, z: 0.97}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5060360132628037296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5669923545332797006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: 4-Blade Bronze Propeller
+  category: PROPULSION
+  description: Submerged phosphor-bronze main screw rotating proportional to engine throttle speed.
+  specs: "Diameter: ~2.1 m  \u2022  4 Fixed Pitch Blades"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &5911934992151850124 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8285881601411639060, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &8129779251029087444
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5911934992151850124}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.7, y: 2.25, z: 1.7}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &7873913836195987769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5911934992151850124}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Deck Hose-Handling Crane
+  category: CARGO HANDLING
+  description: Hydraulic pedestal crane used to hoist heavy oil transfer hoses, spare valves, and deck cargo skids.
+  specs: "Boom Length: 8.6 m  \u2022  SWL: 12 Tonnes  \u2022  360\xB0 Slewing Pedestal"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &6184767544081903975 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8440451275331582713, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7106470522663519952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6184767544081903975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Ship Manifold \u2014 Petrol Line"
+  fluidType: 1
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.98, g: 0.8, b: 0.14, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &3421184312272985
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6184767544081903975}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.66999996, y: 0.66999996, z: 9.95}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1416775080158638990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6184767544081903975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Ship Manifold \u2014 Petrol Line"
+  category: SHIP PIPELINE
+  description: Transverse shimmering petrol crossover manifold connected to gate valves on port and starboard. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: Petrol  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 7106470522663519952}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
 --- !u!4 &6376393962014850324 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8686234636439484044, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
@@ -8468,6 +9516,229 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
   m_PrefabInstance: {fileID: 6848228016469029984}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &6604811125692244384 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 333490266619811264, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &7055557747653549603
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6604811125692244384}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10.85, y: 48.25, z: 8.8}
+  m_Center: {x: 0, y: 0, z: 0.875}
+--- !u!114 &2964630386697248422
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6604811125692244384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Oil Tanker Hull"
+  category: VESSEL HULL
+  description: Double-hull coastal oil tanker painted in navy topsides, white waterline boot-top, and red antifouling lower hull. Draft sinks realistically as oil cargo fills!
+  specs: "LOA: 48.0 m  \u2022  Beam: 10.6 m  \u2022  Capacity: 12,000 BBL  \u2022  IMO 9842107"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 1
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &7401925916466714352 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5066224676745633136, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &7562603902727365968
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7401925916466714352}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.93, y: 1.93, z: 3.9}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2062066755296199530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7401925916466714352}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: ISO Oil Tank Container (Port)
+  category: OIL CARGO
+  description: Deck-secured chemical/refined oil ISO tank container supplementing the main hull cargo tanks.
+  specs: "Stainless Cylindrical Vessel  \u2022  Reinforced Corner Castings"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &7707900465562614845 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5332757037884454819, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4598333825036549288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7707900465562614845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Deck Pipeline \u2014 Crude B"
+  fluidType: 0
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.76, g: 0.28, b: 0.05, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &478001632907562288
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7707900465562614845}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6789683, y: 0.69, z: 26.849998}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6947599094088267273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7707900465562614845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Deck Pipeline \u2014 Crude B"
+  category: SHIP PIPELINE
+  description: Parallel return/discharge line distributing crude oil evenly across hull cargo bays. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: CrudeOil  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 4598333825036549288}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &7803880929001621106 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3694428627465007634, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &9082059663456838936
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7803880929001621106}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10.744, y: 10.65, z: 2.4611568}
+  m_Center: {x: 0, y: 18.7, z: 5.2934666}
+--- !u!114 &7660424802011387796
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7803880929001621106}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Forecastle & Mooring Deck
+  category: DECK STRUCTURE
+  description: Raised flared bow deck housing anchor windlasses, chain stoppers, bollards, and forward mast.
+  specs: "Bow Elev: +5.4 m  \u2022  Twin Hall Stockless Anchors"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
 --- !u!4 &8027864071412755626 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3486200413243185354, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
@@ -8478,3 +9749,126 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -5775271587381946659, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
   m_PrefabInstance: {fileID: 6848228016469029984}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &8258453851970110783 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5939641952937889441, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &7710492033283362884
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8258453851970110783}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 8.05, y: 4.05, z: 2.4}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &9181996754338948248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8258453851970110783}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: Navigation Bridge & Wheelhouse
+  category: BRIDGE / COMMAND
+  description: Elevated panoramic command deck providing 360-degree harbor visibility, radar consoles, engine telegraph, and port/starboard bridge wings.
+  specs: "Elevation: +15.1 m  \u2022  Red/Green Wing Nav Lights  \u2022  Satcom Radomes"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 0}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1
+--- !u!1 &8866158715291779388 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2594961209290716508, guid: 084b147c6f1c3ba4e92f0fb590acaade, type: 3}
+  m_PrefabInstance: {fileID: 6848228016469029984}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &9087544618876407755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8866158715291779388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca33e71a6a91f4c498b8a2e04c3c8f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.TransparentPipeController
+  pipeName: "Deck Pipeline \u2014 Crude A"
+  fluidType: 0
+  opaqueMaterial: {fileID: 0}
+  transparentFlowMaterial: {fileID: 2100000, guid: dc235cfb853964940a4052dd6d68123f, type: 2}
+  oilColor: {r: 0.86, g: 0.34, b: 0.06, a: 1}
+  baseFlowSpeed: 2.4
+  autoTransparentWhenRunning: 1
+  isTransparent: 0
+  flowFactor: 1
+  hasActiveLeak: 0
+  isPumpTransferActive: 1
+--- !u!65 &8749649995781207254
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8866158715291779388}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.6789683, y: 0.69, z: 26.849998}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6236620203400002117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8866158715291779388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e99313665c713624ba8cffe5d433a3cb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OilTankerDelivery.InspectablePart
+  partName: "PETRO TITAN \u2014 Deck Pipeline \u2014 Crude A"
+  category: SHIP PIPELINE
+  description: Longitudinal deck crude transfer pipe running along the centerline rack to the cargo tank domes. Shows realistic moving liquid inside glass cutaway mode [T].
+  specs: "Fluid: CrudeOil  \u2022  Marine Steel/Glass Cutaway [T]"
+  linkedValve: {fileID: 0}
+  linkedPipe: {fileID: 9087544618876407755}
+  isCargoTank: 0
+  isShipHull: 0
+  isLoadingArm: 0
+  isSensorNode: 0
+  isObstacle: 0
+  tankIndex: -1

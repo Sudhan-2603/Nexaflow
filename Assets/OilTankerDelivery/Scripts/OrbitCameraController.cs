@@ -6,14 +6,15 @@ namespace OilTankerDelivery
     public enum CameraPreset
     {
         HeroDock = 0,
-        ShipFollow = 1,
+        ValvesAndPipes = 1,
         ManifoldCloseUp = 2,
-        HarborOverview = 3
+        ShipFollow = 3,
+        HarborOverview = 4
     }
 
     /// <summary>
-    /// Smooth orbit/zoom camera supporting New Input System mouse drag, wheel zoom,
-    /// and 4 curated showcase presets (keys 1-4 or HUD buttons).
+    /// Smooth landscape orbit/zoom camera using New Input System mouse drag, wheel zoom,
+    /// 5 curated presets (keys 1-5), and direct part-focus support.
     /// </summary>
     public class OrbitCameraController : MonoBehaviour
     {
@@ -21,16 +22,18 @@ namespace OilTankerDelivery
         public CameraPreset activePreset = CameraPreset.HeroDock;
 
         [Header("Orbit Parameters")]
-        public float yaw = -132f;
-        public float pitch = 21f;
-        public float distance = 68f;
-        public float minDistance = 14f;
-        public float maxDistance = 210f;
+        public float yaw = 126f;
+        public float pitch = 14f;
+        public float distance = 76f;
+        public float minDistance = 6f;
+        public float maxDistance = 260f;
         public float smoothSpeed = 6f;
 
         private Vector3 currentFocus;
-        private Vector3 targetOffset = new Vector3(10f, 5.5f, 0f);
+        private Vector3 targetOffset = new Vector3(16f, 5.5f, 1f);
         private float currentDist;
+        private bool customFocusActive;
+        private Vector3 customFocusWorld;
 
         private void Start()
         {
@@ -40,34 +43,51 @@ namespace OilTankerDelivery
             ApplyPreset(CameraPreset.HeroDock);
         }
 
+        public void FocusPoint(Vector3 worldPos, float dist)
+        {
+            customFocusActive = true;
+            customFocusWorld = worldPos;
+            distance = Mathf.Clamp(dist, minDistance, maxDistance);
+            pitch = Mathf.Clamp(pitch, 12f, 38f);
+        }
+
         public void ApplyPreset(CameraPreset preset)
         {
+            customFocusActive = false;
             activePreset = preset;
             switch (preset)
             {
                 case CameraPreset.HeroDock:
-                    yaw = -134f;
-                    pitch = 19f;
-                    distance = 68f;
-                    targetOffset = new Vector3(14f, 5.0f, 2f);
+                    yaw = 126f;
+                    pitch = 14f;
+                    distance = 76f;
+                    targetOffset = new Vector3(16f, 5.5f, 1f);
                     break;
-                case CameraPreset.ShipFollow:
-                    yaw = (target != null ? target.eulerAngles.y : 0f) - 148f;
-                    pitch = 16f;
-                    distance = 44f;
-                    targetOffset = new Vector3(0f, 6.5f, -4f);
+                case CameraPreset.ValvesAndPipes:
+                    // Close dramatic angle on Refinery A's Isolation Valves & Transparent Oil Pipes between Tanks & Ship!
+                    customFocusActive = true;
+                    customFocusWorld = new Vector3(45.5f, 5.2f, 0.5f);
+                    yaw = 148f;
+                    pitch = 22f;
+                    distance = 16f;
                     break;
                 case CameraPreset.ManifoldCloseUp:
-                    yaw = -112f;
-                    pitch = 24f;
-                    distance = 19f;
-                    targetOffset = new Vector3(5.5f, 5.8f, 0.5f);
+                    yaw = 114f;
+                    pitch = 22f;
+                    distance = 20f;
+                    targetOffset = new Vector3(6.5f, 5.8f, 0.5f);
+                    break;
+                case CameraPreset.ShipFollow:
+                    yaw = (target != null ? target.eulerAngles.y : 0f) + 28f;
+                    pitch = 14f;
+                    distance = 48f;
+                    targetOffset = new Vector3(0f, 6.2f, -1f);
                     break;
                 case CameraPreset.HarborOverview:
-                    yaw = -138f;
-                    pitch = 38f;
-                    distance = 165f;
-                    targetOffset = new Vector3(-10f, 2f, 58f);
+                    yaw = 132f;
+                    pitch = 30f;
+                    distance = 205f;
+                    targetOffset = new Vector3(-16f, 2f, 70f);
                     break;
             }
         }
@@ -80,9 +100,10 @@ namespace OilTankerDelivery
             if (kb != null)
             {
                 if (kb.digit1Key.wasPressedThisFrame) ApplyPreset(CameraPreset.HeroDock);
-                if (kb.digit2Key.wasPressedThisFrame) ApplyPreset(CameraPreset.ShipFollow);
+                if (kb.digit2Key.wasPressedThisFrame) ApplyPreset(CameraPreset.ValvesAndPipes);
                 if (kb.digit3Key.wasPressedThisFrame) ApplyPreset(CameraPreset.ManifoldCloseUp);
-                if (kb.digit4Key.wasPressedThisFrame) ApplyPreset(CameraPreset.HarborOverview);
+                if (kb.digit4Key.wasPressedThisFrame) ApplyPreset(CameraPreset.ShipFollow);
+                if (kb.digit5Key.wasPressedThisFrame) ApplyPreset(CameraPreset.HarborOverview);
             }
 
             var mouse = Mouse.current;
@@ -90,22 +111,28 @@ namespace OilTankerDelivery
             {
                 if (mouse.rightButton.isPressed || mouse.leftButton.isPressed)
                 {
-                    // Avoid rotating when hovering HUD top/bottom panels via simple drag guard
                     Vector2 delta = mouse.delta.ReadValue();
-                    yaw += delta.x * 0.24f;
-                    pitch = Mathf.Clamp(pitch - delta.y * 0.20f, 4f, 78f);
+                    if (delta.sqrMagnitude > 0.25f)
+                    {
+                        yaw += delta.x * 0.24f;
+                        pitch = Mathf.Clamp(pitch - delta.y * 0.20f, 4f, 78f);
+                    }
                 }
                 float scroll = mouse.scroll.ReadValue().y;
                 if (Mathf.Abs(scroll) > 0.01f)
                 {
-                    distance = Mathf.Clamp(distance - scroll * 0.06f, minDistance, maxDistance);
+                    distance = Mathf.Clamp(distance - scroll * 0.05f, minDistance, maxDistance);
                 }
             }
 
             Vector3 desiredFocus;
-            if (activePreset == CameraPreset.HarborOverview)
+            if (customFocusActive)
             {
-                desiredFocus = new Vector3(-10f, 2f, 65f);
+                desiredFocus = customFocusWorld;
+            }
+            else if (activePreset == CameraPreset.HarborOverview)
+            {
+                desiredFocus = new Vector3(-16f, 2f, 70f);
             }
             else if (activePreset == CameraPreset.HeroDock)
             {

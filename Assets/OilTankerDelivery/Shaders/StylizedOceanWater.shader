@@ -97,10 +97,12 @@ Shader "OilTanker/StylizedOceanWater"
 
             float RippleHeight(float2 xz, float t)
             {
-                float r1 = ValueNoise(xz * 0.22 + float2(t * 0.24, t * 0.16));
-                float r2 = ValueNoise(xz * 0.55 - float2(t * 0.31, -t * 0.21));
-                float r3 = ValueNoise(xz * 1.30 + float2(-t * 0.42, t * 0.34));
-                return r1 * 0.5 + r2 * 0.35 + r3 * 0.15;
+                float r1 = sin(dot(xz, float2( 0.72,  0.69)) * 0.48 + t * 1.10) * 0.34;
+                float r2 = sin(dot(xz, float2(-0.56,  0.83)) * 0.85 + t * 1.55) * 0.26;
+                float r3 = sin(dot(xz, float2( 0.91, -0.41)) * 1.42 + t * 2.05) * 0.18;
+                float r4 = sin(dot(xz, float2(-0.34, -0.94)) * 2.35 - t * 2.40) * 0.12;
+                float r5 = sin(dot(xz, float2( 0.21,  0.98)) * 3.60 + t * 2.90) * 0.06;
+                return (r1 + r2 + r3 + r4 + r5) * 0.5 + 0.5;
             }
 
             Varyings vert(Attributes IN)
@@ -161,13 +163,13 @@ Shader "OilTanker/StylizedOceanWater"
                 float3 waterCol = lerp(_DeepColor.rgb, _ShallowColor.rgb, saturate(shallowMix));
                 waterCol = lerp(waterCol, _HorizonColor.rgb, fresnel * 0.78);
 
-                // Main directional sunlight + glitter specular
+                // Main directional sunlight + crisp ocean glitter specular
                 Light mainLight = GetMainLight();
                 float3 L = normalize(mainLight.direction);
-                float ndl = saturate(dot(N, L) * 0.55 + 0.45);
+                float ndl = saturate(dot(N, L) * 0.52 + 0.48);
                 float3 H = normalize(L + V);
-                float specTight = pow(saturate(dot(N, H)), lerp(32.0, 280.0, _Smoothness)) * 2.2;
-                float specBroad = pow(saturate(dot(N, H)), 24.0) * 0.18;
+                float specTight = pow(saturate(dot(N, H)), lerp(48.0, 220.0, _Smoothness)) * 0.95;
+                float specBroad = pow(saturate(dot(N, H)), 28.0) * 0.12;
 
                 float3 col = waterCol * (0.42 + 0.58 * ndl) * mainLight.color;
                 col += mainLight.color * (specTight + specBroad);

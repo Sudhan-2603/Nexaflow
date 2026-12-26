@@ -5,6 +5,7 @@ namespace OilTankerDelivery
     /// <summary>
     /// Shared ocean wave height formula synchronized with StylizedOceanWater.shader.
     /// </summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public class WaterSurface : MonoBehaviour
     {
         public static WaterSurface Instance { get; private set; }

@@ -41,7 +41,6 @@ namespace OilTankerDelivery
         private Vector3[] autopilotWaypoints;
         private int waypointIndex;
         private float autopilotFinalYaw;
-        private bool hasFinalYaw;
         private System.Action onAutopilotArrived;
 
         private void Awake()
@@ -82,7 +81,6 @@ namespace OilTankerDelivery
             autopilotWaypoints = waypoints;
             waypointIndex = 0;
             autopilotFinalYaw = finalHeadingDeg;
-            hasFinalYaw = true;
             onAutopilotArrived = onArrived;
             autopilotActive = true;
             engineLocked = false;
@@ -257,7 +255,47 @@ namespace OilTankerDelivery
             }
 
             Vector3 forwardFlat = Quaternion.Euler(0f, headingDeg, 0f) * Vector3.forward;
-            transform.position += forwardFlat * (currentSpeed * dt);
+            Vector3 moveDelta = forwardFlat * (currentSpeed * dt);
+            if (!autopilotActive && moveDelta.sqrMagnitude > 1e-6f && IsHullPathBlocked(transform.position + moveDelta, headingDeg, out string blockerName))
+            {
+                // Solid obstacle block — prevent vessel from passing through jetties, buoys, islands, or debris!
+                currentSpeed = 0f;
+                throttle = 0f;
+                var dtMon = DigitalTwinMonitor.Instance;
+                if (dtMon != null)
+                {
+                    dtMon.shipObstacleWarning = true;
+                    dtMon.nearestObstacleName = blockerName;
+                    dtMon.nearestObstacleDist = 0.5f;
+                }
+            }
+            else
+            {
+                transform.position += moveDelta;
+            }
+        }
+
+        private readonly Collider[] hullHits = new Collider[24];
+
+        private bool IsHullPathBlocked(Vector3 nextPos, float yawDeg, out string blockerName)
+        {
+            blockerName = "";
+            Vector3 halfExt = new Vector3(4.8f, 3.0f, 22.0f);
+            Vector3 center = new Vector3(nextPos.x, 3.0f, nextPos.z);
+            int count = Physics.OverlapBoxNonAlloc(center, halfExt, hullHits, Quaternion.Euler(0f, yawDeg, 0f));
+            for (int i = 0; i < count; i++)
+            {
+                var col = hullHits[i];
+                if (col == null || col.transform == transform || col.transform.IsChildOf(transform)) continue;
+                var ip = col.GetComponentInParent<InspectablePart>();
+                if (ip != null && (ip.category == "CONNECTING PIPE" || ip.category == "LOADING ARM" || ip.category == "ISOLATION VALVE"))
+                    continue;
+                if (col.gameObject.name.Contains("ZoneRing") || col.gameObject.name.Contains("Ocean"))
+                    continue;
+                blockerName = ip != null ? ip.partName : col.gameObject.name;
+                return true;
+            }
+            return false;
         }
 
         private void AnimateShipSystems(float dt)

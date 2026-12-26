@@ -20,6 +20,7 @@ namespace OilTankerDelivery
     /// Handles docking detection, mooring lines, articulated loading arm coupling,
     /// animated oil flow pulses, tanker cargo draft changes, and auto-delivery demo mode.
     /// </summary>
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public class OilCargoDeliveryManager : MonoBehaviour
     {
         public static OilCargoDeliveryManager Instance { get; private set; }
@@ -87,7 +88,7 @@ namespace OilTankerDelivery
             {
                 refineryArms.targetCoupled = true;
                 refineryArms.couplingProgress = 1.0f;
-                refineryArms.oilFlowActive = false;
+                refineryArms.oilFlowActive = true;
                 refineryArms.flowColor = new Color(1.0f, 0.62f, 0.12f, 1f);
                 refineryArms.flowDirection = 1f;
             }
@@ -99,6 +100,7 @@ namespace OilTankerDelivery
                 deliveryArms.flowDirection = -1f;
             }
             UpdateMooringLines(refineryBerthMarker, true);
+            statusBanner = "Refinery A — Click Part • [T] Glass Pipes • [P] Report";
         }
 
         private void Update()
